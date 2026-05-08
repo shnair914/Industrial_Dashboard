@@ -1,0 +1,19 @@
+backend/vacuum_distillation/src/main/resources/application.properties
+
+# Backend
+backend/target/
+*.log
+
+# Frontend
+frontend/optimizer-frontend/node_modules/
+frontend/optimizer-frontend/dist/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
